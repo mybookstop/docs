@@ -14,7 +14,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'API', link: '/api/' },
-      { text: '产品手册', link: '/manual/' }
+      { text: '产品手册', link: '/manual/' },
+      { text: '设计规范', link: '/design/epub-extension' }
     ],
     outline: {
       label: '本页目录'
@@ -54,6 +55,14 @@ export default defineConfig({
             { text: '系统设置说明', link: '/manual/settings' },
             { text: '开发 MyBooks 工具', link: '/manual/tool-development' },
             { text: '常见问题', link: '/manual/faq' }
+          ]
+        }
+      ],
+      '/design/': [
+        {
+          text: '设计规范',
+          items: [
+            { text: 'EPUB 扩展规范', link: '/design/epub-extension' }
           ]
         }
       ]
